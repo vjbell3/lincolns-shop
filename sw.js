@@ -1,4 +1,4 @@
-const CACHE_NAME = 'lincolns-shop- v7';
+const CACHE_NAME = 'lincolns-shop- v8';
 const FILES = [
   './',
   './index.html',
